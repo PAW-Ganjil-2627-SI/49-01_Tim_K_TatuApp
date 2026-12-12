@@ -56,3 +56,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/dosen/{dosen}', [DosenController::class, 'show'])->name('dosen.show');
     Route::get('/mahasiswa', [TemaController::class, 'index'])->name('mahasiswa.index');
 });
+
+Route::get('/api/topik', function () {
+    return \App\Models\Topik::all();
+});
