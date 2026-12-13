@@ -32,7 +32,7 @@ class DatabaseSeeder extends Seeder
             ]
         );
 
-        // 2. Data Contoh Topik & Bidang Minat
+        
         Topik::create([
             'nama_topik' => 'Enterprise Architecture & IT Governance',
             'rumpun_ilmu' => 'Sistem Informasi',
@@ -47,7 +47,7 @@ class DatabaseSeeder extends Seeder
             'fokus_penelitian' => 'Analisis pengalaman pengguna dan perancangan antarmuka aplikasi berbasis kebutuhan pengguna.',
         ]);
 
-        // 3. Data Contoh Dosen Pembimbing
+        
         DosenModel::create([
             'nama_dosen' => 'Dr. Ir. Budi Santoso, M.T.',
             'nidn' => '0412048801',
@@ -62,7 +62,7 @@ class DatabaseSeeder extends Seeder
             'kepakaran_riset' => 'UI/UX Design & Sistem Informasi',
         ]);
 
-        // 4. Data Contoh Mahasiswa TA
+       
         MahasiswaTa::create([
             'nim' => '1202230001',
             'nama' => 'Nur Madina Alika Putri',
