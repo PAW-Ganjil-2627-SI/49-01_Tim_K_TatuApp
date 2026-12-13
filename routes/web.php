@@ -55,8 +55,16 @@ Route::middleware('auth')->group(function () {
     Route::get('/dosen', [DosenController::class, 'index'])->name('dosen.index');
     Route::get('/dosen/{dosen}', [DosenController::class, 'show'])->name('dosen.show');
     Route::get('/mahasiswa', [TemaController::class, 'index'])->name('mahasiswa.index');
+<<<<<<< HEAD
 });
 
 Route::get('/api/topik', function () {
     return \App\Models\Topik::all();
+});
+
+Route::get('/api/status', function () {
+    return response()->json([
+        'status' => 'ok',
+        'application' => 'TATU'
+    ]);
 });
